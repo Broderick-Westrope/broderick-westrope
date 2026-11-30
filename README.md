@@ -9,10 +9,10 @@ For an up-to-date list of my top skills, please see [my CV](./CV/cv.pdf). This i
 
 ## 🔭 I’m currently working on...
 
-- [Broderick-Westrope/dimwit](https://github.com/Broderick-Westrope/dimwit) - A tiny macOS menu bar app that dims every screen you aren&#39;t using. (today)
-- [Broderick-Westrope/revu](https://github.com/Broderick-Westrope/revu) - Use AI for code reviews in a way that keeps you in-the-know. (2 days ago)
-- [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) - ⚒️ Opinionated agent harness TUI (2 days ago)
-- [Broderick-Westrope/prpost](https://github.com/Broderick-Westrope/prpost) - Post PRs to Slack from a TUI via a Zapier hook, and keep their state emoji current (3 days ago)
+- [Broderick-Westrope/dimwit](https://github.com/Broderick-Westrope/dimwit) - A tiny macOS menu bar app that dims every screen you aren&#39;t using. (1 day ago)
+- [Broderick-Westrope/revu](https://github.com/Broderick-Westrope/revu) - Use AI for code reviews in a way that keeps you in-the-know. (3 days ago)
+- [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) - ⚒️ Opinionated agent harness TUI (3 days ago)
+- [Broderick-Westrope/prpost](https://github.com/Broderick-Westrope/prpost) - Post PRs to Slack from a TUI via a Zapier hook, and keep their state emoji current (4 days ago)
 - [Broderick-Westrope/wtp](https://github.com/Broderick-Westrope/wtp) - An opinionated fork of satococoa/wtp. (2 weeks ago)
 
 ## 🌱 My latest projects
@@ -31,11 +31,11 @@ For an up-to-date list of my top skills, please see [my CV](./CV/cv.pdf). This i
 
 ## 🔨 Latest Pull Requests I published
 
-- [Give every stack layer its own worktree](https://github.com/Broderick-Westrope/anvil/pull/184) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (3 days ago)
-- [Tighten orchestrator guidance on legwork, lean designs and references](https://github.com/Broderick-Westrope/anvil/pull/183) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (3 days ago)
-- [Fast-forward the root worktree before branching from main](https://github.com/Broderick-Westrope/anvil/pull/182) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (5 days ago)
-- [Clear the chat selection when branching focuses the editor](https://github.com/Broderick-Westrope/anvil/pull/181) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (5 days ago)
-- [Bump otel to v1.47.0 for GO-2026-6974](https://github.com/Broderick-Westrope/anvil/pull/179) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (5 days ago)
+- [Give every stack layer its own worktree](https://github.com/Broderick-Westrope/anvil/pull/184) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (4 days ago)
+- [Tighten orchestrator guidance on legwork, lean designs and references](https://github.com/Broderick-Westrope/anvil/pull/183) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (4 days ago)
+- [Fast-forward the root worktree before branching from main](https://github.com/Broderick-Westrope/anvil/pull/182) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (6 days ago)
+- [Clear the chat selection when branching focuses the editor](https://github.com/Broderick-Westrope/anvil/pull/181) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (6 days ago)
+- [Bump otel to v1.47.0 for GO-2026-6974](https://github.com/Broderick-Westrope/anvil/pull/179) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (6 days ago)
 
 ## ⭐ Recent stars
 
