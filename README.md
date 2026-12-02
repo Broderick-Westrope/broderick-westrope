@@ -9,11 +9,11 @@ For an up-to-date list of my top skills, please see [my CV](./CV/cv.pdf). This i
 
 ## 🔭 I’m currently working on...
 
-- [Broderick-Westrope/dimwit](https://github.com/Broderick-Westrope/dimwit) - A tiny macOS menu bar app that dims every screen you aren&#39;t using. (2 days ago)
-- [Broderick-Westrope/revu](https://github.com/Broderick-Westrope/revu) - Use AI for code reviews in a way that keeps you in-the-know. (4 days ago)
-- [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) - ⚒️ Opinionated agent harness TUI (4 days ago)
-- [Broderick-Westrope/prpost](https://github.com/Broderick-Westrope/prpost) - Post PRs to Slack from a TUI via a Zapier hook, and keep their state emoji current (5 days ago)
-- [Broderick-Westrope/wtp](https://github.com/Broderick-Westrope/wtp) - An opinionated fork of satococoa/wtp. (2 weeks ago)
+- [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) - ⚒️ Opinionated agent harness TUI (today)
+- [Broderick-Westrope/dimwit](https://github.com/Broderick-Westrope/dimwit) - A tiny macOS menu bar app that dims every screen you aren&#39;t using. (3 days ago)
+- [Broderick-Westrope/revu](https://github.com/Broderick-Westrope/revu) - Use AI for code reviews in a way that keeps you in-the-know. (5 days ago)
+- [Broderick-Westrope/prpost](https://github.com/Broderick-Westrope/prpost) - Post PRs to Slack from a TUI via a Zapier hook, and keep their state emoji current (6 days ago)
+- [Broderick-Westrope/wtp](https://github.com/Broderick-Westrope/wtp) - An opinionated fork of satococoa/wtp. (3 weeks ago)
 
 ## 🌱 My latest projects
 
@@ -25,17 +25,17 @@ For an up-to-date list of my top skills, please see [my CV](./CV/cv.pdf). This i
 
 ## 🚀 Latest releases I've contributed to
 
-- [Broderick-Westrope/wtp](https://github.com/Broderick-Westrope/wtp) ([v3.5.0](https://github.com/Broderick-Westrope/wtp/releases/tag/v3.5.0), 2 weeks ago) - An opinionated fork of satococoa/wtp.
+- [Broderick-Westrope/wtp](https://github.com/Broderick-Westrope/wtp) ([v3.5.0](https://github.com/Broderick-Westrope/wtp/releases/tag/v3.5.0), 3 weeks ago) - An opinionated fork of satococoa/wtp.
 - [Broderick-Westrope/muninn](https://github.com/Broderick-Westrope/muninn) ([v0.10.1](https://github.com/Broderick-Westrope/muninn/releases/tag/v0.10.1), 1 month ago) - Local code search across all your GitHub repos, for you and your agents.
 - [Broderick-Westrope/tetrigo](https://github.com/Broderick-Westrope/tetrigo) ([v0.2.0](https://github.com/Broderick-Westrope/tetrigo/releases/tag/v0.2.0), 2 years ago) - Play Tetris in your terminal.
 
 ## 🔨 Latest Pull Requests I published
 
-- [Give every stack layer its own worktree](https://github.com/Broderick-Westrope/anvil/pull/184) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (5 days ago)
-- [Tighten orchestrator guidance on legwork, lean designs and references](https://github.com/Broderick-Westrope/anvil/pull/183) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (5 days ago)
-- [Fast-forward the root worktree before branching from main](https://github.com/Broderick-Westrope/anvil/pull/182) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 week ago)
-- [Clear the chat selection when branching focuses the editor](https://github.com/Broderick-Westrope/anvil/pull/181) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 week ago)
-- [Bump otel to v1.47.0 for GO-2026-6974](https://github.com/Broderick-Westrope/anvil/pull/179) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 week ago)
+- [Let the daytime topic health check finish](https://github.com/Broderick-Westrope/dotagents/pull/14) on [Broderick-Westrope/dotagents](https://github.com/Broderick-Westrope/dotagents) (today)
+- [Auto-approve subagents of auto-approved sessions](https://github.com/Broderick-Westrope/anvil/pull/188) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Add /sitrep to get back up to speed on a long session](https://github.com/Broderick-Westrope/dotagents/pull/13) on [Broderick-Westrope/dotagents](https://github.com/Broderick-Westrope/dotagents) (1 day ago)
+- [Tell agents the user skims, so heavy turns lead with next steps](https://github.com/Broderick-Westrope/anvil/pull/187) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
+- [Show the orchestrator which MCP servers each agent can reach](https://github.com/Broderick-Westrope/anvil/pull/186) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
 
 ## ⭐ Recent stars
 
