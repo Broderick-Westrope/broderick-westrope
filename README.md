@@ -9,9 +9,9 @@ For an up-to-date list of my top skills, please see [my CV](./CV/cv.pdf). This i
 
 ## 🔭 I’m currently working on...
 
-- [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) - ⚒️ Opinionated agent harness TUI (1 day ago)
-- [Broderick-Westrope/dimwit](https://github.com/Broderick-Westrope/dimwit) - A tiny macOS menu bar app that dims every screen you aren&#39;t using. (4 days ago)
-- [Broderick-Westrope/revu](https://github.com/Broderick-Westrope/revu) - Use AI for code reviews in a way that keeps you in-the-know. (6 days ago)
+- [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) - ⚒️ Opinionated agent harness TUI (today)
+- [Broderick-Westrope/dimwit](https://github.com/Broderick-Westrope/dimwit) - A tiny macOS menu bar app that dims every screen you aren&#39;t using. (5 days ago)
+- [Broderick-Westrope/revu](https://github.com/Broderick-Westrope/revu) - Use AI for code reviews in a way that keeps you in-the-know. (1 week ago)
 - [Broderick-Westrope/prpost](https://github.com/Broderick-Westrope/prpost) - Post PRs to Slack from a TUI via a Zapier hook, and keep their state emoji current (1 week ago)
 - [Broderick-Westrope/wtp](https://github.com/Broderick-Westrope/wtp) - An opinionated fork of satococoa/wtp. (3 weeks ago)
 
@@ -31,11 +31,11 @@ For an up-to-date list of my top skills, please see [my CV](./CV/cv.pdf). This i
 
 ## 🔨 Latest Pull Requests I published
 
-- [Let the daytime topic health check finish](https://github.com/Broderick-Westrope/dotagents/pull/14) on [Broderick-Westrope/dotagents](https://github.com/Broderick-Westrope/dotagents) (1 day ago)
-- [Auto-approve subagents of auto-approved sessions](https://github.com/Broderick-Westrope/anvil/pull/188) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
-- [Add /sitrep to get back up to speed on a long session](https://github.com/Broderick-Westrope/dotagents/pull/13) on [Broderick-Westrope/dotagents](https://github.com/Broderick-Westrope/dotagents) (2 days ago)
-- [Tell agents the user skims, so heavy turns lead with next steps](https://github.com/Broderick-Westrope/anvil/pull/187) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (2 days ago)
-- [Show the orchestrator which MCP servers each agent can reach](https://github.com/Broderick-Westrope/anvil/pull/186) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (2 days ago)
+- [Let hooks opt into subagents&#39; tool calls](https://github.com/Broderick-Westrope/anvil/pull/189) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
+- [Let the daytime topic health check finish](https://github.com/Broderick-Westrope/dotagents/pull/14) on [Broderick-Westrope/dotagents](https://github.com/Broderick-Westrope/dotagents) (2 days ago)
+- [Auto-approve subagents of auto-approved sessions](https://github.com/Broderick-Westrope/anvil/pull/188) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (2 days ago)
+- [Add /sitrep to get back up to speed on a long session](https://github.com/Broderick-Westrope/dotagents/pull/13) on [Broderick-Westrope/dotagents](https://github.com/Broderick-Westrope/dotagents) (3 days ago)
+- [Tell agents the user skims, so heavy turns lead with next steps](https://github.com/Broderick-Westrope/anvil/pull/187) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (3 days ago)
 
 ## ⭐ Recent stars
 
