@@ -9,7 +9,7 @@ For an up-to-date list of my top skills, please see [my CV](./CV/cv.pdf). This i
 
 ## 🔭 I’m currently working on...
 
-- [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) - ⚒️ Opinionated agent harness TUI (1 day ago)
+- [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) - ⚒️ Opinionated agent harness TUI (today)
 - [Broderick-Westrope/dimwit](https://github.com/Broderick-Westrope/dimwit) - A tiny macOS menu bar app that dims every screen you aren&#39;t using. (6 days ago)
 - [Broderick-Westrope/revu](https://github.com/Broderick-Westrope/revu) - Use AI for code reviews in a way that keeps you in-the-know. (1 week ago)
 - [Broderick-Westrope/prpost](https://github.com/Broderick-Westrope/prpost) - Post PRs to Slack from a TUI via a Zapier hook, and keep their state emoji current (1 week ago)
@@ -31,11 +31,11 @@ For an up-to-date list of my top skills, please see [my CV](./CV/cv.pdf). This i
 
 ## 🔨 Latest Pull Requests I published
 
-- [Let hooks opt into subagents&#39; tool calls](https://github.com/Broderick-Westrope/anvil/pull/189) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (2 days ago)
-- [Let the daytime topic health check finish](https://github.com/Broderick-Westrope/dotagents/pull/14) on [Broderick-Westrope/dotagents](https://github.com/Broderick-Westrope/dotagents) (3 days ago)
-- [Auto-approve subagents of auto-approved sessions](https://github.com/Broderick-Westrope/anvil/pull/188) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (3 days ago)
-- [Add /sitrep to get back up to speed on a long session](https://github.com/Broderick-Westrope/dotagents/pull/13) on [Broderick-Westrope/dotagents](https://github.com/Broderick-Westrope/dotagents) (4 days ago)
-- [Tell agents the user skims, so heavy turns lead with next steps](https://github.com/Broderick-Westrope/anvil/pull/187) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (4 days ago)
+- [Drop unused skills and commands and lint the plugin&#39;s agent text](https://github.com/Broderick-Westrope/dotagents/pull/15) on [Broderick-Westrope/dotagents](https://github.com/Broderick-Westrope/dotagents) (today)
+- [Make shipped prompts match the code and drop what it already enforces](https://github.com/Broderick-Westrope/anvil/pull/194) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Prune AGENTS.md to what code and config don&#39;t say, and lint the style rules](https://github.com/Broderick-Westrope/anvil/pull/193) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Tick the remove-workflows checks done after merging](https://github.com/Broderick-Westrope/anvil/pull/192) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Remove workflows](https://github.com/Broderick-Westrope/anvil/pull/190) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
 
 ## ⭐ Recent stars
 
