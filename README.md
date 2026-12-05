@@ -31,11 +31,11 @@ For an up-to-date list of my top skills, please see [my CV](./CV/cv.pdf). This i
 
 ## 🔨 Latest Pull Requests I published
 
+- [Add pruning-agent-text for auditing agent text against code and usage](https://github.com/Broderick-Westrope/dotagents/pull/17) on [Broderick-Westrope/dotagents](https://github.com/Broderick-Westrope/dotagents) (today)
+- [Name the install step and offer the finishing options at the end of /build](https://github.com/Broderick-Westrope/dotagents/pull/16) on [Broderick-Westrope/dotagents](https://github.com/Broderick-Westrope/dotagents) (today)
+- [Add a land option to finishing-a-development-branch](https://github.com/Broderick-Westrope/anvil/pull/195) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
 - [Drop unused skills and commands and lint the plugin&#39;s agent text](https://github.com/Broderick-Westrope/dotagents/pull/15) on [Broderick-Westrope/dotagents](https://github.com/Broderick-Westrope/dotagents) (today)
 - [Make shipped prompts match the code and drop what it already enforces](https://github.com/Broderick-Westrope/anvil/pull/194) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Prune AGENTS.md to what code and config don&#39;t say, and lint the style rules](https://github.com/Broderick-Westrope/anvil/pull/193) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Tick the remove-workflows checks done after merging](https://github.com/Broderick-Westrope/anvil/pull/192) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Remove workflows](https://github.com/Broderick-Westrope/anvil/pull/190) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
 
 ## ⭐ Recent stars
 
