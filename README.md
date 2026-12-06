@@ -10,7 +10,7 @@ For an up-to-date list of my top skills, please see [my CV](./CV/cv.pdf). This i
 ## 🔭 I’m currently working on...
 
 - [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) - ⚒️ Opinionated agent harness TUI (today)
-- [Broderick-Westrope/dimwit](https://github.com/Broderick-Westrope/dimwit) - A tiny macOS menu bar app that dims every screen you aren&#39;t using. (6 days ago)
+- [Broderick-Westrope/dimwit](https://github.com/Broderick-Westrope/dimwit) - A tiny macOS menu bar app that dims every screen you aren&#39;t using. (1 week ago)
 - [Broderick-Westrope/revu](https://github.com/Broderick-Westrope/revu) - Use AI for code reviews in a way that keeps you in-the-know. (1 week ago)
 - [Broderick-Westrope/prpost](https://github.com/Broderick-Westrope/prpost) - Post PRs to Slack from a TUI via a Zapier hook, and keep their state emoji current (1 week ago)
 - [Broderick-Westrope/wtp](https://github.com/Broderick-Westrope/wtp) - An opinionated fork of satococoa/wtp. (3 weeks ago)
@@ -31,11 +31,11 @@ For an up-to-date list of my top skills, please see [my CV](./CV/cv.pdf). This i
 
 ## 🔨 Latest Pull Requests I published
 
-- [Add pruning-agent-text for auditing agent text against code and usage](https://github.com/Broderick-Westrope/dotagents/pull/17) on [Broderick-Westrope/dotagents](https://github.com/Broderick-Westrope/dotagents) (today)
-- [Name the install step and offer the finishing options at the end of /build](https://github.com/Broderick-Westrope/dotagents/pull/16) on [Broderick-Westrope/dotagents](https://github.com/Broderick-Westrope/dotagents) (today)
-- [Add a land option to finishing-a-development-branch](https://github.com/Broderick-Westrope/anvil/pull/195) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Drop unused skills and commands and lint the plugin&#39;s agent text](https://github.com/Broderick-Westrope/dotagents/pull/15) on [Broderick-Westrope/dotagents](https://github.com/Broderick-Westrope/dotagents) (today)
-- [Make shipped prompts match the code and drop what it already enforces](https://github.com/Broderick-Westrope/anvil/pull/194) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Tell the parent to end its turn to wait for background subagents](https://github.com/Broderick-Westrope/anvil/pull/199) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Audit PR description claims and show a reference explained in place](https://github.com/Broderick-Westrope/anvil/pull/198) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Act on the 6 Dec correction mining](https://github.com/Broderick-Westrope/dotagents/pull/19) on [Broderick-Westrope/dotagents](https://github.com/Broderick-Westrope/dotagents) (today)
+- [Merge the orchestrator prompt&#39;s overlapping sections into one workflow](https://github.com/Broderick-Westrope/anvil/pull/197) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
+- [Look for existing checks before proposing new ones in pruning-agent-text](https://github.com/Broderick-Westrope/dotagents/pull/18) on [Broderick-Westrope/dotagents](https://github.com/Broderick-Westrope/dotagents) (1 day ago)
 
 ## ⭐ Recent stars
 
