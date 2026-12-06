@@ -31,11 +31,11 @@ For an up-to-date list of my top skills, please see [my CV](./CV/cv.pdf). This i
 
 ## 🔨 Latest Pull Requests I published
 
+- [Downscale images where they enter a session](https://github.com/Broderick-Westrope/anvil/pull/205) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Add a ui-ideas skill for usage-driven UI brainstorms](https://github.com/Broderick-Westrope/anvil/pull/204) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
 - [Ask the orchestrator for a bash description again, without requiring it](https://github.com/Broderick-Westrope/anvil/pull/203) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
 - [Highlight a bash command in the tool drill-in](https://github.com/Broderick-Westrope/anvil/pull/202) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
 - [Make the prompt queue editable, pausable and safe from Esc](https://github.com/Broderick-Westrope/anvil/pull/201) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Rebuild when a builtin skill changes](https://github.com/Broderick-Westrope/anvil/pull/200) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Tell the parent to end its turn to wait for background subagents](https://github.com/Broderick-Westrope/anvil/pull/199) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
 
 ## ⭐ Recent stars
 
