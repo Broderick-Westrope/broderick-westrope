@@ -31,11 +31,11 @@ For an up-to-date list of my top skills, please see [my CV](./CV/cv.pdf). This i
 
 ## 🔨 Latest Pull Requests I published
 
+- [Ask the orchestrator for a bash description again, without requiring it](https://github.com/Broderick-Westrope/anvil/pull/203) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Highlight a bash command in the tool drill-in](https://github.com/Broderick-Westrope/anvil/pull/202) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Make the prompt queue editable, pausable and safe from Esc](https://github.com/Broderick-Westrope/anvil/pull/201) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Rebuild when a builtin skill changes](https://github.com/Broderick-Westrope/anvil/pull/200) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
 - [Tell the parent to end its turn to wait for background subagents](https://github.com/Broderick-Westrope/anvil/pull/199) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Audit PR description claims and show a reference explained in place](https://github.com/Broderick-Westrope/anvil/pull/198) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Act on the 6 Dec correction mining](https://github.com/Broderick-Westrope/dotagents/pull/19) on [Broderick-Westrope/dotagents](https://github.com/Broderick-Westrope/dotagents) (today)
-- [Merge the orchestrator prompt&#39;s overlapping sections into one workflow](https://github.com/Broderick-Westrope/anvil/pull/197) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
-- [Look for existing checks before proposing new ones in pruning-agent-text](https://github.com/Broderick-Westrope/dotagents/pull/18) on [Broderick-Westrope/dotagents](https://github.com/Broderick-Westrope/dotagents) (1 day ago)
 
 ## ⭐ Recent stars
 
