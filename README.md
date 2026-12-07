@@ -9,9 +9,9 @@ For an up-to-date list of my top skills, please see [my CV](./CV/cv.pdf). This i
 
 ## 🔭 I’m currently working on...
 
+- [Broderick-Westrope/revu](https://github.com/Broderick-Westrope/revu) - Use AI for code reviews in a way that keeps you in-the-know. (today)
 - [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) - ⚒️ Opinionated agent harness TUI (today)
 - [Broderick-Westrope/dimwit](https://github.com/Broderick-Westrope/dimwit) - A tiny macOS menu bar app that dims every screen you aren&#39;t using. (1 week ago)
-- [Broderick-Westrope/revu](https://github.com/Broderick-Westrope/revu) - Use AI for code reviews in a way that keeps you in-the-know. (1 week ago)
 - [Broderick-Westrope/prpost](https://github.com/Broderick-Westrope/prpost) - Post PRs to Slack from a TUI via a Zapier hook, and keep their state emoji current (1 week ago)
 - [Broderick-Westrope/wtp](https://github.com/Broderick-Westrope/wtp) - An opinionated fork of satococoa/wtp. (3 weeks ago)
 
@@ -31,11 +31,11 @@ For an up-to-date list of my top skills, please see [my CV](./CV/cv.pdf). This i
 
 ## 🔨 Latest Pull Requests I published
 
-- [Downscale images where they enter a session](https://github.com/Broderick-Westrope/anvil/pull/205) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
-- [Add a ui-ideas skill for usage-driven UI brainstorms](https://github.com/Broderick-Westrope/anvil/pull/204) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
-- [Ask the orchestrator for a bash description again, without requiring it](https://github.com/Broderick-Westrope/anvil/pull/203) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
-- [Highlight a bash command in the tool drill-in](https://github.com/Broderick-Westrope/anvil/pull/202) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
-- [Make the prompt queue editable, pausable and safe from Esc](https://github.com/Broderick-Westrope/anvil/pull/201) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
+- [Stop a click on a lone spinner from adding blank rows](https://github.com/Broderick-Westrope/anvil/pull/211) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Show time gaps and prompt times in the chat](https://github.com/Broderick-Westrope/anvil/pull/210) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Copy a session&#39;s ID and open a session by ID](https://github.com/Broderick-Westrope/anvil/pull/209) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Mark a turn&#39;s final answer with a left accent rule](https://github.com/Broderick-Westrope/anvil/pull/208) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Keep wrapped URLs clickable on every row](https://github.com/Broderick-Westrope/anvil/pull/207) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
 
 ## ⭐ Recent stars
 
