@@ -9,8 +9,8 @@ For an up-to-date list of my top skills, please see [my CV](./CV/cv.pdf). This i
 
 ## 🔭 I’m currently working on...
 
-- [Broderick-Westrope/revu](https://github.com/Broderick-Westrope/revu) - Use AI for code reviews in a way that keeps you in-the-know. (today)
 - [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) - ⚒️ Opinionated agent harness TUI (today)
+- [Broderick-Westrope/revu](https://github.com/Broderick-Westrope/revu) - Use AI for code reviews in a way that keeps you in-the-know. (1 day ago)
 - [Broderick-Westrope/dimwit](https://github.com/Broderick-Westrope/dimwit) - A tiny macOS menu bar app that dims every screen you aren&#39;t using. (1 week ago)
 - [Broderick-Westrope/prpost](https://github.com/Broderick-Westrope/prpost) - Post PRs to Slack from a TUI via a Zapier hook, and keep their state emoji current (1 week ago)
 - [Broderick-Westrope/wtp](https://github.com/Broderick-Westrope/wtp) - An opinionated fork of satococoa/wtp. (3 weeks ago)
@@ -31,11 +31,11 @@ For an up-to-date list of my top skills, please see [my CV](./CV/cv.pdf). This i
 
 ## 🔨 Latest Pull Requests I published
 
-- [Stop a click on a lone spinner from adding blank rows](https://github.com/Broderick-Westrope/anvil/pull/211) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Show time gaps and prompt times in the chat](https://github.com/Broderick-Westrope/anvil/pull/210) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Copy a session&#39;s ID and open a session by ID](https://github.com/Broderick-Westrope/anvil/pull/209) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Mark a turn&#39;s final answer with a left accent rule](https://github.com/Broderick-Westrope/anvil/pull/208) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Keep wrapped URLs clickable on every row](https://github.com/Broderick-Westrope/anvil/pull/207) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [feat(anthropic): let cache control set the cache TTL](https://github.com/charmbracelet/fantasy/pull/487) on [charmbracelet/fantasy](https://github.com/charmbracelet/fantasy) (1 day ago)
+- [Quieter final-answer marker, drop time-gap rules, fix links that swallow a closing paren](https://github.com/Broderick-Westrope/anvil/pull/216) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
+- [Review with GPT-6.1 Terra instead of Opus](https://github.com/Broderick-Westrope/dotagents/pull/21) on [Broderick-Westrope/dotagents](https://github.com/Broderick-Westrope/dotagents) (1 day ago)
+- [Bump fantasy to v0.48.4 so gpt-6 models get their reasoning effort](https://github.com/Broderick-Westrope/anvil/pull/214) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
+- [Stop a click on a lone spinner from adding blank rows](https://github.com/Broderick-Westrope/anvil/pull/211) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
 
 ## ⭐ Recent stars
 
