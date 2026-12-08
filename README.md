@@ -31,11 +31,11 @@ For an up-to-date list of my top skills, please see [my CV](./CV/cv.pdf). This i
 
 ## 🔨 Latest Pull Requests I published
 
-- [feat(anthropic): let cache control set the cache TTL](https://github.com/charmbracelet/fantasy/pull/487) on [charmbracelet/fantasy](https://github.com/charmbracelet/fantasy) (1 day ago)
+- [Add a chief of staff that runs leads in the background](https://github.com/Broderick-Westrope/anvil/pull/218) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Mark commands for the Anvil chief and sweep its unclosed leads](https://github.com/Broderick-Westrope/dotagents/pull/22) on [Broderick-Westrope/dotagents](https://github.com/Broderick-Westrope/dotagents) (today)
+- [Keep background orchestrations going past the wake cap](https://github.com/Broderick-Westrope/anvil/pull/217) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [feat(anthropic): cache TTL and the cache write split by TTL](https://github.com/charmbracelet/fantasy/pull/487) on [charmbracelet/fantasy](https://github.com/charmbracelet/fantasy) (1 day ago)
 - [Quieter final-answer marker, drop time-gap rules, fix links that swallow a closing paren](https://github.com/Broderick-Westrope/anvil/pull/216) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
-- [Review with GPT-6.1 Terra instead of Opus](https://github.com/Broderick-Westrope/dotagents/pull/21) on [Broderick-Westrope/dotagents](https://github.com/Broderick-Westrope/dotagents) (1 day ago)
-- [Bump fantasy to v0.48.4 so gpt-6 models get their reasoning effort](https://github.com/Broderick-Westrope/anvil/pull/214) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
-- [Stop a click on a lone spinner from adding blank rows](https://github.com/Broderick-Westrope/anvil/pull/211) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
 
 ## ⭐ Recent stars
 
