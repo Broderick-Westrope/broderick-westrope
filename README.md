@@ -9,11 +9,11 @@ For an up-to-date list of my top skills, please see [my CV](./CV/cv.pdf). This i
 
 ## 🔭 I’m currently working on...
 
-- [Broderick-Westrope/chimera](https://github.com/Broderick-Westrope/chimera) - A fast mutation tester for Go: every mutant compiled into one test binary, switched on at run time (today)
 - [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) - ⚒️ Opinionated agent harness TUI (today)
-- [Broderick-Westrope/revu](https://github.com/Broderick-Westrope/revu) - Use AI for code reviews in a way that keeps you in-the-know. (2 days ago)
+- [Broderick-Westrope/chimera](https://github.com/Broderick-Westrope/chimera) - A fast mutation tester for Go: every mutant compiled into one test binary, switched on at run time (1 day ago)
+- [Broderick-Westrope/revu](https://github.com/Broderick-Westrope/revu) - Use AI for code reviews in a way that keeps you in-the-know. (3 days ago)
 - [Broderick-Westrope/dimwit](https://github.com/Broderick-Westrope/dimwit) - A tiny macOS menu bar app that dims every screen you aren&#39;t using. (1 week ago)
-- [Broderick-Westrope/prpost](https://github.com/Broderick-Westrope/prpost) - Post PRs to Slack from a TUI via a Zapier hook, and keep their state emoji current (1 week ago)
+- [Broderick-Westrope/prpost](https://github.com/Broderick-Westrope/prpost) - Post PRs to Slack from a TUI via a Zapier hook, and keep their state emoji current (2 weeks ago)
 
 ## 🌱 My latest projects
 
@@ -31,11 +31,11 @@ For an up-to-date list of my top skills, please see [my CV](./CV/cv.pdf). This i
 
 ## 🔨 Latest Pull Requests I published
 
-- [Deliver background results to the branches that started them](https://github.com/Broderick-Westrope/anvil/pull/223) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Kill the mutants Chimera found surviving from the chief-and-leads change](https://github.com/Broderick-Westrope/anvil/pull/222) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Run the mutation check with Chimera instead of gremlins](https://github.com/Broderick-Westrope/anvil/pull/221) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Show the chief&#39;s leads: header chips, a Leads panel and a real subagent composer](https://github.com/Broderick-Westrope/anvil/pull/220) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Split large packages&#39; mutation runs into shards by file](https://github.com/Broderick-Westrope/anvil/pull/219) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
+- [Add --fail-to-pass: do the branch&#39;s tests fail on the old code?](https://github.com/Broderick-Westrope/chimera/pull/6) on [Broderick-Westrope/chimera](https://github.com/Broderick-Westrope/chimera) (today)
+- [Add opt-in Go operators: nil errors, zero bodies, removed defers](https://github.com/Broderick-Westrope/chimera/pull/5) on [Broderick-Westrope/chimera](https://github.com/Broderick-Westrope/chimera) (today)
+- [Add --ratchet to catch weakened tests](https://github.com/Broderick-Westrope/chimera/pull/4) on [Broderick-Westrope/chimera](https://github.com/Broderick-Westrope/chimera) (today)
+- [Write reports for Stryker&#39;s mutation-testing-elements viewer](https://github.com/Broderick-Westrope/chimera/pull/3) on [Broderick-Westrope/chimera](https://github.com/Broderick-Westrope/chimera) (today)
+- [Keep Chimera&#39;s builds out of the user&#39;s Go build cache](https://github.com/Broderick-Westrope/chimera/pull/2) on [Broderick-Westrope/chimera](https://github.com/Broderick-Westrope/chimera) (today)
 
 ## ⭐ Recent stars
 
