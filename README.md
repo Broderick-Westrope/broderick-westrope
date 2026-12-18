@@ -9,7 +9,7 @@ For an up-to-date list of my top skills, please see [my CV](./CV/cv.pdf). This i
 
 ## 🔭 I’m currently working on...
 
-- [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) - ⚒️ Opinionated agent harness TUI (1 day ago)
+- [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) - ⚒️ Opinionated agent harness TUI (2 days ago)
 - [Broderick-Westrope/chimera](https://github.com/Broderick-Westrope/chimera) - A fast mutation tester for Go: every mutant compiled into one test binary, switched on at run time (1 week ago)
 - [Broderick-Westrope/revu](https://github.com/Broderick-Westrope/revu) - Use AI for code reviews in a way that keeps you in-the-know. (1 week ago)
 - [Broderick-Westrope/dimwit](https://github.com/Broderick-Westrope/dimwit) - A tiny macOS menu bar app that dims every screen you aren&#39;t using. (2 weeks ago)
@@ -31,11 +31,11 @@ For an up-to-date list of my top skills, please see [my CV](./CV/cv.pdf). This i
 
 ## 🔨 Latest Pull Requests I published
 
-- [Vendor hex-annotate from anomalyco/hex](https://github.com/Broderick-Westrope/dotagents/pull/24) on [Broderick-Westrope/dotagents](https://github.com/Broderick-Westrope/dotagents) (today)
-- [Bump Go to 1.27.5 and x/net to v0.64.0 for four govulncheck findings](https://github.com/Broderick-Westrope/anvil/pull/230) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
-- [Keep the chief&#39;s prompt cache for an hour](https://github.com/Broderick-Westrope/anvil/pull/229) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
-- [Send a memory file once when another context path links to it](https://github.com/Broderick-Westrope/anvil/pull/228) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
-- [Run Chimera v0.2.0 in the mutation check and show what each survivor&#39;s tests are missing](https://github.com/Broderick-Westrope/anvil/pull/226) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 week ago)
+- [Serve a window over the anvil serve contract so other TUIs, a GUI and editors can drive it](https://github.com/Broderick-Westrope/anvil/pull/231) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Vendor hex-annotate from anomalyco/hex](https://github.com/Broderick-Westrope/dotagents/pull/24) on [Broderick-Westrope/dotagents](https://github.com/Broderick-Westrope/dotagents) (1 day ago)
+- [Bump Go to 1.27.5 and x/net to v0.64.0 for four govulncheck findings](https://github.com/Broderick-Westrope/anvil/pull/230) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (2 days ago)
+- [Keep the chief&#39;s prompt cache for an hour](https://github.com/Broderick-Westrope/anvil/pull/229) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (2 days ago)
+- [Send a memory file once when another context path links to it](https://github.com/Broderick-Westrope/anvil/pull/228) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (2 days ago)
 
 ## ⭐ Recent stars
 
