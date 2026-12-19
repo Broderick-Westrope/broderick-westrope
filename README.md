@@ -9,9 +9,9 @@ For an up-to-date list of my top skills, please see [my CV](./CV/cv.pdf). This i
 
 ## 🔭 I’m currently working on...
 
+- [Broderick-Westrope/chimera](https://github.com/Broderick-Westrope/chimera) - A fast mutation tester for Go: every mutant compiled into one test binary, switched on at run time (today)
+- [Broderick-Westrope/revu](https://github.com/Broderick-Westrope/revu) - Use AI for code reviews in a way that keeps you in-the-know. (today)
 - [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) - ⚒️ Opinionated agent harness TUI (today)
-- [Broderick-Westrope/chimera](https://github.com/Broderick-Westrope/chimera) - A fast mutation tester for Go: every mutant compiled into one test binary, switched on at run time (1 week ago)
-- [Broderick-Westrope/revu](https://github.com/Broderick-Westrope/revu) - Use AI for code reviews in a way that keeps you in-the-know. (1 week ago)
 - [Broderick-Westrope/dimwit](https://github.com/Broderick-Westrope/dimwit) - A tiny macOS menu bar app that dims every screen you aren&#39;t using. (2 weeks ago)
 - [Broderick-Westrope/prpost](https://github.com/Broderick-Westrope/prpost) - Post PRs to Slack from a TUI via a Zapier hook, and keep their state emoji current (3 weeks ago)
 
@@ -31,11 +31,11 @@ For an up-to-date list of my top skills, please see [my CV](./CV/cv.pdf). This i
 
 ## 🔨 Latest Pull Requests I published
 
+- [Keep a classic mutant&#39;s operands grouped as parsed](https://github.com/Broderick-Westrope/chimera/pull/9) on [Broderick-Westrope/chimera](https://github.com/Broderick-Westrope/chimera) (today)
+- [Temporary: list every Windows test failure on the hosts branch (do not merge)](https://github.com/Broderick-Westrope/anvil/pull/235) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Add Send Review to Anvil](https://github.com/Broderick-Westrope/revu/pull/2) on [Broderick-Westrope/revu](https://github.com/Broderick-Westrope/revu) (today)
+- [Run each directory&#39;s sessions in a host, with windows as its clients](https://github.com/Broderick-Westrope/anvil/pull/234) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
 - [Judge classic mutants with the tests their probes see reach them](https://github.com/Broderick-Westrope/chimera/pull/8) on [Broderick-Westrope/chimera](https://github.com/Broderick-Westrope/chimera) (today)
-- [Timing only: hosts branch under Chimera&#39;s staged classic engine (do not merge)](https://github.com/Broderick-Westrope/anvil/pull/233) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Shrink each Anvil window: release idle heap and link externally on darwin installs](https://github.com/Broderick-Westrope/anvil/pull/232) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
-- [Serve a window over the anvil serve contract so other TUIs, a GUI and editors can drive it](https://github.com/Broderick-Westrope/anvil/pull/231) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
-- [Vendor hex-annotate from anomalyco/hex](https://github.com/Broderick-Westrope/dotagents/pull/24) on [Broderick-Westrope/dotagents](https://github.com/Broderick-Westrope/dotagents) (2 days ago)
 
 ## ⭐ Recent stars
 
