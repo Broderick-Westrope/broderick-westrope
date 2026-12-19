@@ -31,11 +31,11 @@ For an up-to-date list of my top skills, please see [my CV](./CV/cv.pdf). This i
 
 ## 🔨 Latest Pull Requests I published
 
-- [Keep a classic mutant&#39;s operands grouped as parsed](https://github.com/Broderick-Westrope/chimera/pull/9) on [Broderick-Westrope/chimera](https://github.com/Broderick-Westrope/chimera) (today)
-- [Temporary: list every Windows test failure on the hosts branch (do not merge)](https://github.com/Broderick-Westrope/anvil/pull/235) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Add Send Review to Anvil](https://github.com/Broderick-Westrope/revu/pull/2) on [Broderick-Westrope/revu](https://github.com/Broderick-Westrope/revu) (today)
-- [Run each directory&#39;s sessions in a host, with windows as its clients](https://github.com/Broderick-Westrope/anvil/pull/234) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Judge classic mutants with the tests their probes see reach them](https://github.com/Broderick-Westrope/chimera/pull/8) on [Broderick-Westrope/chimera](https://github.com/Broderick-Westrope/chimera) (today)
+- [Add task install-gui to install the GUI as Anvil.app](https://github.com/Broderick-Westrope/anvil/pull/241) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Pass the mutation check when the changed Go lines have no mutants](https://github.com/Broderick-Westrope/anvil/pull/240) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Timing only: Go-only change (do not merge)](https://github.com/Broderick-Westrope/anvil/pull/239) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Timing only: GUI-only change (do not merge)](https://github.com/Broderick-Westrope/anvil/pull/238) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Tell the chief a lead&#39;s task ends when it reports done](https://github.com/Broderick-Westrope/anvil/pull/237) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
 
 ## ⭐ Recent stars
 
