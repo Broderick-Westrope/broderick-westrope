@@ -31,11 +31,11 @@ For an up-to-date list of my top skills, please see [my CV](./CV/cv.pdf). This i
 
 ## 🔨 Latest Pull Requests I published
 
-- [Shrink each Anvil window: release idle heap and link externally on darwin installs](https://github.com/Broderick-Westrope/anvil/pull/232) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Serve a window over the anvil serve contract so other TUIs, a GUI and editors can drive it](https://github.com/Broderick-Westrope/anvil/pull/231) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Vendor hex-annotate from anomalyco/hex](https://github.com/Broderick-Westrope/dotagents/pull/24) on [Broderick-Westrope/dotagents](https://github.com/Broderick-Westrope/dotagents) (1 day ago)
-- [Bump Go to 1.27.5 and x/net to v0.64.0 for four govulncheck findings](https://github.com/Broderick-Westrope/anvil/pull/230) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (2 days ago)
-- [Keep the chief&#39;s prompt cache for an hour](https://github.com/Broderick-Westrope/anvil/pull/229) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (2 days ago)
+- [Shrink each Anvil window: release idle heap and link externally on darwin installs](https://github.com/Broderick-Westrope/anvil/pull/232) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
+- [Serve a window over the anvil serve contract so other TUIs, a GUI and editors can drive it](https://github.com/Broderick-Westrope/anvil/pull/231) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
+- [Vendor hex-annotate from anomalyco/hex](https://github.com/Broderick-Westrope/dotagents/pull/24) on [Broderick-Westrope/dotagents](https://github.com/Broderick-Westrope/dotagents) (2 days ago)
+- [Bump Go to 1.27.5 and x/net to v0.64.0 for four govulncheck findings](https://github.com/Broderick-Westrope/anvil/pull/230) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (3 days ago)
+- [Keep the chief&#39;s prompt cache for an hour](https://github.com/Broderick-Westrope/anvil/pull/229) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (3 days ago)
 
 ## ⭐ Recent stars
 
