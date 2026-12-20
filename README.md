@@ -31,11 +31,11 @@ For an up-to-date list of my top skills, please see [my CV](./CV/cv.pdf). This i
 
 ## 🔨 Latest Pull Requests I published
 
+- [Drop the final-reply marker and make A expand or collapse every fold](https://github.com/Broderick-Westrope/anvil/pull/264) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Start leads on matching commands instead of procedures in briefs](https://github.com/Broderick-Westrope/anvil/pull/263) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Replace work references in fixtures, tests and docs with fictional projects](https://github.com/Broderick-Westrope/anvil/pull/262) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
 - [Show Send Review to Anvil in the README](https://github.com/Broderick-Westrope/revu/pull/3) on [Broderick-Westrope/revu](https://github.com/Broderick-Westrope/revu) (today)
 - [Lead the README with the chief, leads, hosts and the app](https://github.com/Broderick-Westrope/anvil/pull/261) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Let the installed GUI write, so home&#39;s seen leads clear](https://github.com/Broderick-Westrope/anvil/pull/260) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Keep the chief quiet on wakes and fold the wakes that wrote nothing](https://github.com/Broderick-Westrope/anvil/pull/259) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Keep the model chosen with ctrl&#43;l across a host restart or reload](https://github.com/Broderick-Westrope/anvil/pull/258) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
 
 ## ⭐ Recent stars
 
