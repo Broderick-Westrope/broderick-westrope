@@ -9,9 +9,9 @@ For an up-to-date list of my top skills, please see [my CV](./CV/cv.pdf). This i
 
 ## 🔭 I’m currently working on...
 
-- [Broderick-Westrope/chimera](https://github.com/Broderick-Westrope/chimera) - A fast mutation tester for Go: every mutant compiled into one test binary, switched on at run time (today)
 - [Broderick-Westrope/revu](https://github.com/Broderick-Westrope/revu) - Use AI for code reviews in a way that keeps you in-the-know. (today)
 - [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) - ⚒️ Opinionated agent harness TUI (today)
+- [Broderick-Westrope/chimera](https://github.com/Broderick-Westrope/chimera) - A fast mutation tester for Go: every mutant compiled into one test binary, switched on at run time (today)
 - [Broderick-Westrope/dimwit](https://github.com/Broderick-Westrope/dimwit) - A tiny macOS menu bar app that dims every screen you aren&#39;t using. (3 weeks ago)
 - [Broderick-Westrope/prpost](https://github.com/Broderick-Westrope/prpost) - Post PRs to Slack from a TUI via a Zapier hook, and keep their state emoji current (3 weeks ago)
 
@@ -31,11 +31,11 @@ For an up-to-date list of my top skills, please see [my CV](./CV/cv.pdf). This i
 
 ## 🔨 Latest Pull Requests I published
 
-- [Tell leads to start a fresh specialist per task and when to call the devil&#39;s advocate](https://github.com/Broderick-Westrope/anvil/pull/253) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Review a finished lead from the GUI: its report, changes, PR and Revu](https://github.com/Broderick-Westrope/anvil/pull/252) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Rest the GUI on home, and count a lead seen only while Brodie is looking](https://github.com/Broderick-Westrope/anvil/pull/251) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Keep a restart&#39;s turns when their resume markers can&#39;t be saved, and repair schema an edited migration left out](https://github.com/Broderick-Westrope/anvil/pull/250) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Restart a busy host onto a new build after five minutes](https://github.com/Broderick-Westrope/anvil/pull/249) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Show Send Review to Anvil in the README](https://github.com/Broderick-Westrope/revu/pull/3) on [Broderick-Westrope/revu](https://github.com/Broderick-Westrope/revu) (today)
+- [Lead the README with the chief, leads, hosts and the app](https://github.com/Broderick-Westrope/anvil/pull/261) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Let the installed GUI write, so home&#39;s seen leads clear](https://github.com/Broderick-Westrope/anvil/pull/260) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Keep the chief quiet on wakes and fold the wakes that wrote nothing](https://github.com/Broderick-Westrope/anvil/pull/259) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Keep the model chosen with ctrl&#43;l across a host restart or reload](https://github.com/Broderick-Westrope/anvil/pull/258) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
 
 ## ⭐ Recent stars
 
