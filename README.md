@@ -12,7 +12,7 @@ For an up-to-date list of my top skills, please see [my CV](./CV/cv.pdf). This i
 - [Broderick-Westrope/chimera](https://github.com/Broderick-Westrope/chimera) - A fast mutation tester for Go: every mutant compiled into one test binary, switched on at run time (today)
 - [Broderick-Westrope/revu](https://github.com/Broderick-Westrope/revu) - Use AI for code reviews in a way that keeps you in-the-know. (today)
 - [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) - ⚒️ Opinionated agent harness TUI (today)
-- [Broderick-Westrope/dimwit](https://github.com/Broderick-Westrope/dimwit) - A tiny macOS menu bar app that dims every screen you aren&#39;t using. (2 weeks ago)
+- [Broderick-Westrope/dimwit](https://github.com/Broderick-Westrope/dimwit) - A tiny macOS menu bar app that dims every screen you aren&#39;t using. (3 weeks ago)
 - [Broderick-Westrope/prpost](https://github.com/Broderick-Westrope/prpost) - Post PRs to Slack from a TUI via a Zapier hook, and keep their state emoji current (3 weeks ago)
 
 ## 🌱 My latest projects
@@ -31,11 +31,11 @@ For an up-to-date list of my top skills, please see [my CV](./CV/cv.pdf). This i
 
 ## 🔨 Latest Pull Requests I published
 
-- [Add task install-gui to install the GUI as Anvil.app](https://github.com/Broderick-Westrope/anvil/pull/241) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Pass the mutation check when the changed Go lines have no mutants](https://github.com/Broderick-Westrope/anvil/pull/240) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Timing only: Go-only change (do not merge)](https://github.com/Broderick-Westrope/anvil/pull/239) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Timing only: GUI-only change (do not merge)](https://github.com/Broderick-Westrope/anvil/pull/238) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Tell the chief a lead&#39;s task ends when it reports done](https://github.com/Broderick-Westrope/anvil/pull/237) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Steer, stop, retry and close leads from the GUI](https://github.com/Broderick-Westrope/anvil/pull/245) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Report wrap-guard runs outside /wrap as skipped](https://github.com/Broderick-Westrope/dotagents/pull/25) on [Broderick-Westrope/dotagents](https://github.com/Broderick-Westrope/dotagents) (today)
+- [Fold each turn&#39;s actions under its reply and show hooks as markers](https://github.com/Broderick-Westrope/anvil/pull/244) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Answer questions and permissions from the GUI, laid out as the accepted mock](https://github.com/Broderick-Westrope/anvil/pull/243) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Show a task call that messages an existing subagent as a steer](https://github.com/Broderick-Westrope/anvil/pull/242) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
 
 ## ⭐ Recent stars
 
