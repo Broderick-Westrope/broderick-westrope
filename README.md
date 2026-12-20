@@ -31,11 +31,11 @@ For an up-to-date list of my top skills, please see [my CV](./CV/cv.pdf). This i
 
 ## 🔨 Latest Pull Requests I published
 
-- [Steer, stop, retry and close leads from the GUI](https://github.com/Broderick-Westrope/anvil/pull/245) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Report wrap-guard runs outside /wrap as skipped](https://github.com/Broderick-Westrope/dotagents/pull/25) on [Broderick-Westrope/dotagents](https://github.com/Broderick-Westrope/dotagents) (today)
-- [Fold each turn&#39;s actions under its reply and show hooks as markers](https://github.com/Broderick-Westrope/anvil/pull/244) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Answer questions and permissions from the GUI, laid out as the accepted mock](https://github.com/Broderick-Westrope/anvil/pull/243) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Show a task call that messages an existing subagent as a steer](https://github.com/Broderick-Westrope/anvil/pull/242) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
+- [Tell leads to start a fresh specialist per task and when to call the devil&#39;s advocate](https://github.com/Broderick-Westrope/anvil/pull/253) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Review a finished lead from the GUI: its report, changes, PR and Revu](https://github.com/Broderick-Westrope/anvil/pull/252) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Rest the GUI on home, and count a lead seen only while Brodie is looking](https://github.com/Broderick-Westrope/anvil/pull/251) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Keep a restart&#39;s turns when their resume markers can&#39;t be saved, and repair schema an edited migration left out](https://github.com/Broderick-Westrope/anvil/pull/250) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Restart a busy host onto a new build after five minutes](https://github.com/Broderick-Westrope/anvil/pull/249) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
 
 ## ⭐ Recent stars
 
