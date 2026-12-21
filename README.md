@@ -31,11 +31,11 @@ For an up-to-date list of my top skills, please see [my CV](./CV/cv.pdf). This i
 
 ## 🔨 Latest Pull Requests I published
 
-- [Let Brodie clear the GUI home&#39;s &#34;Since you last looked&#34;](https://github.com/Broderick-Westrope/anvil/pull/275) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Open HTML files in their default app from the GUI and the TUI&#39;s o](https://github.com/Broderick-Westrope/anvil/pull/274) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Open no other apps when an agent starts the GUI](https://github.com/Broderick-Westrope/anvil/pull/273) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Keep agent GUI checks off Brodie&#39;s desktop](https://github.com/Broderick-Westrope/anvil/pull/272) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Paste and drop images and files into the GUI&#39;s chief composer](https://github.com/Broderick-Westrope/anvil/pull/271) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Draw the GUI wordmark&#39;s anvil with the app icon&#39;s mark](https://github.com/Broderick-Westrope/anvil/pull/297) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Keep discussion with the chief and give lead briefs one shape](https://github.com/Broderick-Westrope/anvil/pull/296) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Keep the context when a summary fails](https://github.com/Broderick-Westrope/anvil/pull/295) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Make the chief&#39;s todo list Brodie&#39;s Today, pinned above the GUI queue](https://github.com/Broderick-Westrope/anvil/pull/294) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Quote a selection from a chief reply into the GUI composer](https://github.com/Broderick-Westrope/anvil/pull/292) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
 
 ## ⭐ Recent stars
 
