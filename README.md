@@ -11,7 +11,7 @@ For an up-to-date list of my top skills, please see [my CV](./CV/cv.pdf). This i
 
 - [Broderick-Westrope/revu](https://github.com/Broderick-Westrope/revu) - Use AI for code reviews in a way that keeps you in-the-know. (today)
 - [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) - ⚒️ Opinionated agent harness TUI (today)
-- [Broderick-Westrope/chimera](https://github.com/Broderick-Westrope/chimera) - A fast mutation tester for Go: every mutant compiled into one test binary, switched on at run time (today)
+- [Broderick-Westrope/chimera](https://github.com/Broderick-Westrope/chimera) - A fast mutation tester for Go: every mutant compiled into one test binary, switched on at run time (1 day ago)
 - [Broderick-Westrope/dimwit](https://github.com/Broderick-Westrope/dimwit) - A tiny macOS menu bar app that dims every screen you aren&#39;t using. (3 weeks ago)
 - [Broderick-Westrope/prpost](https://github.com/Broderick-Westrope/prpost) - Post PRs to Slack from a TUI via a Zapier hook, and keep their state emoji current (3 weeks ago)
 
@@ -31,11 +31,11 @@ For an up-to-date list of my top skills, please see [my CV](./CV/cv.pdf). This i
 
 ## 🔨 Latest Pull Requests I published
 
-- [Drop the final-reply marker and make A expand or collapse every fold](https://github.com/Broderick-Westrope/anvil/pull/264) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Start leads on matching commands instead of procedures in briefs](https://github.com/Broderick-Westrope/anvil/pull/263) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Replace work references in fixtures, tests and docs with fictional projects](https://github.com/Broderick-Westrope/anvil/pull/262) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Show Send Review to Anvil in the README](https://github.com/Broderick-Westrope/revu/pull/3) on [Broderick-Westrope/revu](https://github.com/Broderick-Westrope/revu) (today)
-- [Lead the README with the chief, leads, hosts and the app](https://github.com/Broderick-Westrope/anvil/pull/261) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Let Brodie clear the GUI home&#39;s &#34;Since you last looked&#34;](https://github.com/Broderick-Westrope/anvil/pull/275) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Open HTML files in their default app from the GUI and the TUI&#39;s o](https://github.com/Broderick-Westrope/anvil/pull/274) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Open no other apps when an agent starts the GUI](https://github.com/Broderick-Westrope/anvil/pull/273) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Keep agent GUI checks off Brodie&#39;s desktop](https://github.com/Broderick-Westrope/anvil/pull/272) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Paste and drop images and files into the GUI&#39;s chief composer](https://github.com/Broderick-Westrope/anvil/pull/271) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
 
 ## ⭐ Recent stars
 
