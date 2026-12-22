@@ -31,11 +31,11 @@ For an up-to-date list of my top skills, please see [my CV](./CV/cv.pdf). This i
 
 ## 🔨 Latest Pull Requests I published
 
+- [Wrap or truncate every long GUI text, and test every scene for overflow](https://github.com/Broderick-Westrope/anvil/pull/308) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
 - [Keep comms with the user: leads draft, nobody offers to send](https://github.com/Broderick-Westrope/anvil/pull/307) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
 - [Decide by who sees a step: act on work only the user sees, ask about the rest](https://github.com/Broderick-Westrope/anvil/pull/306) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
 - [Let the chief watch GitHub for review requests, PR comments and mentions](https://github.com/Broderick-Westrope/anvil/pull/305) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
 - [Give the chief every tool a session has and retire note_edit](https://github.com/Broderick-Westrope/anvil/pull/304) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
-- [Add a confirm permission action that yolo never answers](https://github.com/Broderick-Westrope/anvil/pull/303) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
 
 ## ⭐ Recent stars
 
