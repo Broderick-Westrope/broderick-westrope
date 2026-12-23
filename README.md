@@ -10,8 +10,8 @@ For an up-to-date list of my top skills, please see [my CV](./CV/cv.pdf). This i
 ## 🔭 I’m currently working on...
 
 - [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) - ⚒️ Opinionated agent harness TUI (today)
-- [Broderick-Westrope/revu](https://github.com/Broderick-Westrope/revu) - Use AI for code reviews in a way that keeps you in-the-know. (1 day ago)
-- [Broderick-Westrope/chimera](https://github.com/Broderick-Westrope/chimera) - A fast mutation tester for Go: every mutant compiled into one test binary, switched on at run time (2 days ago)
+- [Broderick-Westrope/revu](https://github.com/Broderick-Westrope/revu) - Use AI for code reviews in a way that keeps you in-the-know. (2 days ago)
+- [Broderick-Westrope/chimera](https://github.com/Broderick-Westrope/chimera) - A fast mutation tester for Go: every mutant compiled into one test binary, switched on at run time (3 days ago)
 - [Broderick-Westrope/dimwit](https://github.com/Broderick-Westrope/dimwit) - A tiny macOS menu bar app that dims every screen you aren&#39;t using. (3 weeks ago)
 - [Broderick-Westrope/prpost](https://github.com/Broderick-Westrope/prpost) - Post PRs to Slack from a TUI via a Zapier hook, and keep their state emoji current (3 weeks ago)
 
@@ -31,11 +31,11 @@ For an up-to-date list of my top skills, please see [my CV](./CV/cv.pdf). This i
 
 ## 🔨 Latest Pull Requests I published
 
-- [Wrap or truncate every long GUI text, and test every scene for overflow](https://github.com/Broderick-Westrope/anvil/pull/308) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Keep comms with the user: leads draft, nobody offers to send](https://github.com/Broderick-Westrope/anvil/pull/307) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Decide by who sees a step: act on work only the user sees, ask about the rest](https://github.com/Broderick-Westrope/anvil/pull/306) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Let the chief watch GitHub for review requests, PR comments and mentions](https://github.com/Broderick-Westrope/anvil/pull/305) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
-- [Give the chief every tool a session has and retire note_edit](https://github.com/Broderick-Westrope/anvil/pull/304) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
+- [Wrap or truncate every long GUI text, and test every scene for overflow](https://github.com/Broderick-Westrope/anvil/pull/308) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
+- [Keep comms with the user: leads draft, nobody offers to send](https://github.com/Broderick-Westrope/anvil/pull/307) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
+- [Decide by who sees a step: act on work only the user sees, ask about the rest](https://github.com/Broderick-Westrope/anvil/pull/306) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
+- [Let the chief watch GitHub for review requests, PR comments and mentions](https://github.com/Broderick-Westrope/anvil/pull/305) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (2 days ago)
+- [Give the chief every tool a session has and retire note_edit](https://github.com/Broderick-Westrope/anvil/pull/304) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (2 days ago)
 
 ## ⭐ Recent stars
 
