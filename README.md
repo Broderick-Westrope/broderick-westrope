@@ -31,11 +31,11 @@ For an up-to-date list of my top skills, please see [my CV](./CV/cv.pdf). This i
 
 ## 🔨 Latest Pull Requests I published
 
+- [Clean up the GUI: a lead-state enum, shared helpers and UI shells](https://github.com/Broderick-Westrope/anvil/pull/316) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Report window status and resume commands to Rex (OSC 7501, OSC 7577)](https://github.com/Broderick-Westrope/anvil/pull/315) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Render the chief&#39;s proposals and reasons as Markdown, and ask for structured asks](https://github.com/Broderick-Westrope/anvil/pull/314) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Link q-refs in the chief&#39;s chat, and make Today selectable and quotable](https://github.com/Broderick-Westrope/anvil/pull/313) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
 - [Add GUI text size and a Settings panel (⌘, ⌘= ⌘- ⌘0)](https://github.com/Broderick-Westrope/anvil/pull/312) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Show what you asked that started each lead](https://github.com/Broderick-Westrope/anvil/pull/311) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Warn that a closed lid sleeps the nightly run, and log each sleep](https://github.com/Broderick-Westrope/dotagents/pull/27) on [Broderick-Westrope/dotagents](https://github.com/Broderick-Westrope/dotagents) (today)
-- [Send GUI prompts on ⌘↵ only, so Enter always adds a line](https://github.com/Broderick-Westrope/anvil/pull/310) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Design: leads as tabs you talk to directly (T90)](https://github.com/Broderick-Westrope/anvil/pull/309) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
 
 ## ⭐ Recent stars
 
