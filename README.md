@@ -31,11 +31,11 @@ For an up-to-date list of my top skills, please see [my CV](./CV/cv.pdf). This i
 
 ## 🔨 Latest Pull Requests I published
 
-- [Wrap or truncate every long GUI text, and test every scene for overflow](https://github.com/Broderick-Westrope/anvil/pull/308) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
-- [Keep comms with the user: leads draft, nobody offers to send](https://github.com/Broderick-Westrope/anvil/pull/307) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
-- [Decide by who sees a step: act on work only the user sees, ask about the rest](https://github.com/Broderick-Westrope/anvil/pull/306) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
-- [Let the chief watch GitHub for review requests, PR comments and mentions](https://github.com/Broderick-Westrope/anvil/pull/305) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (2 days ago)
-- [Give the chief every tool a session has and retire note_edit](https://github.com/Broderick-Westrope/anvil/pull/304) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (2 days ago)
+- [Add GUI text size and a Settings panel (⌘, ⌘= ⌘- ⌘0)](https://github.com/Broderick-Westrope/anvil/pull/312) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Show what you asked that started each lead](https://github.com/Broderick-Westrope/anvil/pull/311) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Warn that a closed lid sleeps the nightly run, and log each sleep](https://github.com/Broderick-Westrope/dotagents/pull/27) on [Broderick-Westrope/dotagents](https://github.com/Broderick-Westrope/dotagents) (today)
+- [Send GUI prompts on ⌘↵ only, so Enter always adds a line](https://github.com/Broderick-Westrope/anvil/pull/310) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Design: leads as tabs you talk to directly (T90)](https://github.com/Broderick-Westrope/anvil/pull/309) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
 
 ## ⭐ Recent stars
 
