@@ -10,10 +10,10 @@ For an up-to-date list of my top skills, please see [my CV](./CV/cv.pdf). This i
 ## 🔭 I’m currently working on...
 
 - [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) - ⚒️ Opinionated agent harness TUI (today)
-- [Broderick-Westrope/revu](https://github.com/Broderick-Westrope/revu) - Use AI for code reviews in a way that keeps you in-the-know. (2 days ago)
-- [Broderick-Westrope/chimera](https://github.com/Broderick-Westrope/chimera) - A fast mutation tester for Go: every mutant compiled into one test binary, switched on at run time (3 days ago)
+- [Broderick-Westrope/revu](https://github.com/Broderick-Westrope/revu) - Use AI for code reviews in a way that keeps you in-the-know. (3 days ago)
+- [Broderick-Westrope/chimera](https://github.com/Broderick-Westrope/chimera) - A fast mutation tester for Go: every mutant compiled into one test binary, switched on at run time (4 days ago)
 - [Broderick-Westrope/dimwit](https://github.com/Broderick-Westrope/dimwit) - A tiny macOS menu bar app that dims every screen you aren&#39;t using. (3 weeks ago)
-- [Broderick-Westrope/prpost](https://github.com/Broderick-Westrope/prpost) - Post PRs to Slack from a TUI via a Zapier hook, and keep their state emoji current (3 weeks ago)
+- [Broderick-Westrope/prpost](https://github.com/Broderick-Westrope/prpost) - Post PRs to Slack from a TUI via a Zapier hook, and keep their state emoji current (4 weeks ago)
 
 ## 🌱 My latest projects
 
@@ -31,11 +31,11 @@ For an up-to-date list of my top skills, please see [my CV](./CV/cv.pdf). This i
 
 ## 🔨 Latest Pull Requests I published
 
-- [Clean up the GUI: a lead-state enum, shared helpers and UI shells](https://github.com/Broderick-Westrope/anvil/pull/316) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Report window status and resume commands to Rex (OSC 7501, OSC 7577)](https://github.com/Broderick-Westrope/anvil/pull/315) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Render the chief&#39;s proposals and reasons as Markdown, and ask for structured asks](https://github.com/Broderick-Westrope/anvil/pull/314) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Link q-refs in the chief&#39;s chat, and make Today selectable and quotable](https://github.com/Broderick-Westrope/anvil/pull/313) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Add GUI text size and a Settings panel (⌘, ⌘= ⌘- ⌘0)](https://github.com/Broderick-Westrope/anvil/pull/312) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Clean up the GUI: a lead-state enum, shared helpers and UI shells](https://github.com/Broderick-Westrope/anvil/pull/316) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
+- [Report window status and resume commands to Rex (OSC 7501, OSC 7577)](https://github.com/Broderick-Westrope/anvil/pull/315) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
+- [Render the chief&#39;s proposals and reasons as Markdown, and ask for structured asks](https://github.com/Broderick-Westrope/anvil/pull/314) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
+- [Link q-refs in the chief&#39;s chat, and make Today selectable and quotable](https://github.com/Broderick-Westrope/anvil/pull/313) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
+- [Add GUI text size and a Settings panel (⌘, ⌘= ⌘- ⌘0)](https://github.com/Broderick-Westrope/anvil/pull/312) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
 
 ## ⭐ Recent stars
 
