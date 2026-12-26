@@ -31,11 +31,11 @@ For an up-to-date list of my top skills, please see [my CV](./CV/cv.pdf). This i
 
 ## 🔨 Latest Pull Requests I published
 
+- [Move the GUI&#39;s toasts off the next item&#39;s title](https://github.com/Broderick-Westrope/anvil/pull/319) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Make the nightly run always leave a report, and skip nights it would sleep or die through](https://github.com/Broderick-Westrope/dotagents/pull/28) on [Broderick-Westrope/dotagents](https://github.com/Broderick-Westrope/dotagents) (today)
 - [Split the GUI&#39;s State into groups that own their fields](https://github.com/Broderick-Westrope/anvil/pull/318) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
 - [Say a host&#39;s background subagents keep running when a TUI window quits](https://github.com/Broderick-Westrope/anvil/pull/317) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
 - [Clean up the GUI: a lead-state enum, shared helpers and UI shells](https://github.com/Broderick-Westrope/anvil/pull/316) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (3 days ago)
-- [Report window status and resume commands to Rex (OSC 7501, OSC 7577)](https://github.com/Broderick-Westrope/anvil/pull/315) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (3 days ago)
-- [Render the chief&#39;s proposals and reasons as Markdown, and ask for structured asks](https://github.com/Broderick-Westrope/anvil/pull/314) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (3 days ago)
 
 ## ⭐ Recent stars
 
