@@ -31,11 +31,11 @@ For an up-to-date list of my top skills, please see [my CV](./CV/cv.pdf). This i
 
 ## 🔨 Latest Pull Requests I published
 
-- [Add lead.artifacts and a Touched section on closed leads (T90 slice 2, part 1)](https://github.com/Broderick-Westrope/anvil/pull/321) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
-- [Keep unattended runs going after a rule denies a step](https://github.com/Broderick-Westrope/anvil/pull/320) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
-- [Move the GUI&#39;s toasts off the next item&#39;s title](https://github.com/Broderick-Westrope/anvil/pull/319) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
-- [Make the nightly run always leave a report, and skip nights it would sleep or die through](https://github.com/Broderick-Westrope/dotagents/pull/28) on [Broderick-Westrope/dotagents](https://github.com/Broderick-Westrope/dotagents) (1 day ago)
-- [Split the GUI&#39;s State into groups that own their fields](https://github.com/Broderick-Westrope/anvil/pull/318) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (2 days ago)
+- [Add the GUI&#39;s lead page: header, timeline across runs, Touched and links (T90 slice 2)](https://github.com/Broderick-Westrope/anvil/pull/326) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Describe the task tool&#39;s parameters to the model](https://github.com/Broderick-Westrope/anvil/pull/325) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Rebuild when any embedded file changes](https://github.com/Broderick-Westrope/anvil/pull/324) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Fix a race in the chief hour-cache summary test](https://github.com/Broderick-Westrope/anvil/pull/323) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Move the GUI&#39;s wall-clock times into one module, with midnight right on DST days](https://github.com/Broderick-Westrope/anvil/pull/322) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
 
 ## ⭐ Recent stars
 
