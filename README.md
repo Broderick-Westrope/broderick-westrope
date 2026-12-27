@@ -10,9 +10,9 @@ For an up-to-date list of my top skills, please see [my CV](./CV/cv.pdf). This i
 ## 🔭 I’m currently working on...
 
 - [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) - ⚒️ Opinionated agent harness TUI (today)
-- [Broderick-Westrope/revu](https://github.com/Broderick-Westrope/revu) - Use AI for code reviews in a way that keeps you in-the-know. (5 days ago)
-- [Broderick-Westrope/chimera](https://github.com/Broderick-Westrope/chimera) - A fast mutation tester for Go: every mutant compiled into one test binary, switched on at run time (6 days ago)
-- [Broderick-Westrope/dimwit](https://github.com/Broderick-Westrope/dimwit) - A tiny macOS menu bar app that dims every screen you aren&#39;t using. (3 weeks ago)
+- [Broderick-Westrope/revu](https://github.com/Broderick-Westrope/revu) - Use AI for code reviews in a way that keeps you in-the-know. (6 days ago)
+- [Broderick-Westrope/chimera](https://github.com/Broderick-Westrope/chimera) - A fast mutation tester for Go: every mutant compiled into one test binary, switched on at run time (1 week ago)
+- [Broderick-Westrope/dimwit](https://github.com/Broderick-Westrope/dimwit) - A tiny macOS menu bar app that dims every screen you aren&#39;t using. (4 weeks ago)
 - [Broderick-Westrope/prpost](https://github.com/Broderick-Westrope/prpost) - Post PRs to Slack from a TUI via a Zapier hook, and keep their state emoji current (1 month ago)
 
 ## 🌱 My latest projects
@@ -31,11 +31,11 @@ For an up-to-date list of my top skills, please see [my CV](./CV/cv.pdf). This i
 
 ## 🔨 Latest Pull Requests I published
 
-- [Add lead.artifacts and a Touched section on closed leads (T90 slice 2, part 1)](https://github.com/Broderick-Westrope/anvil/pull/321) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Keep unattended runs going after a rule denies a step](https://github.com/Broderick-Westrope/anvil/pull/320) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Move the GUI&#39;s toasts off the next item&#39;s title](https://github.com/Broderick-Westrope/anvil/pull/319) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Make the nightly run always leave a report, and skip nights it would sleep or die through](https://github.com/Broderick-Westrope/dotagents/pull/28) on [Broderick-Westrope/dotagents](https://github.com/Broderick-Westrope/dotagents) (today)
-- [Split the GUI&#39;s State into groups that own their fields](https://github.com/Broderick-Westrope/anvil/pull/318) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
+- [Add lead.artifacts and a Touched section on closed leads (T90 slice 2, part 1)](https://github.com/Broderick-Westrope/anvil/pull/321) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
+- [Keep unattended runs going after a rule denies a step](https://github.com/Broderick-Westrope/anvil/pull/320) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
+- [Move the GUI&#39;s toasts off the next item&#39;s title](https://github.com/Broderick-Westrope/anvil/pull/319) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
+- [Make the nightly run always leave a report, and skip nights it would sleep or die through](https://github.com/Broderick-Westrope/dotagents/pull/28) on [Broderick-Westrope/dotagents](https://github.com/Broderick-Westrope/dotagents) (1 day ago)
+- [Split the GUI&#39;s State into groups that own their fields](https://github.com/Broderick-Westrope/anvil/pull/318) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (2 days ago)
 
 ## ⭐ Recent stars
 
