@@ -31,11 +31,11 @@ For an up-to-date list of my top skills, please see [my CV](./CV/cv.pdf). This i
 
 ## 🔨 Latest Pull Requests I published
 
+- [Finish the GUI cleanup: overlays, sizes and the chief pane own their rules; shared quiet buttons and small cards](https://github.com/Broderick-Westrope/anvil/pull/331) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
 - [Draw HTML lists inside GUI table cells as lines](https://github.com/Broderick-Westrope/anvil/pull/330) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
 - [Add yolo auto: rules deny without prompting and the agent hands the step over](https://github.com/Broderick-Westrope/anvil/pull/329) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
 - [Remind /today on Mondays to back up Horme&#39;s D1](https://github.com/Broderick-Westrope/dotagents/pull/29) on [Broderick-Westrope/dotagents](https://github.com/Broderick-Westrope/dotagents) (1 day ago)
 - [Add the GUI&#39;s lead page: header, timeline across runs, Touched and links (T90 slice 2)](https://github.com/Broderick-Westrope/anvil/pull/326) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (2 days ago)
-- [Describe the task tool&#39;s parameters to the model](https://github.com/Broderick-Westrope/anvil/pull/325) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (2 days ago)
 
 ## ⭐ Recent stars
 
