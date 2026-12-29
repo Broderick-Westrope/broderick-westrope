@@ -9,7 +9,7 @@ For an up-to-date list of my top skills, please see [my CV](./CV/cv.pdf). This i
 
 ## 🔭 I’m currently working on...
 
-- [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) - ⚒️ Opinionated agent harness TUI (1 day ago)
+- [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) - ⚒️ Opinionated agent harness TUI (today)
 - [Broderick-Westrope/revu](https://github.com/Broderick-Westrope/revu) - Use AI for code reviews in a way that keeps you in-the-know. (1 week ago)
 - [Broderick-Westrope/chimera](https://github.com/Broderick-Westrope/chimera) - A fast mutation tester for Go: every mutant compiled into one test binary, switched on at run time (1 week ago)
 - [Broderick-Westrope/dimwit](https://github.com/Broderick-Westrope/dimwit) - A tiny macOS menu bar app that dims every screen you aren&#39;t using. (1 month ago)
@@ -31,11 +31,11 @@ For an up-to-date list of my top skills, please see [my CV](./CV/cv.pdf). This i
 
 ## 🔨 Latest Pull Requests I published
 
+- [Let a restart drain wait for the background calls it stopped to let go of their subagents](https://github.com/Broderick-Westrope/anvil/pull/335) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Count the job waker&#39;s runs under its lock instead of a WaitGroup](https://github.com/Broderick-Westrope/anvil/pull/334) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Wait for the stopped lead close to end before resuming it in the restart test](https://github.com/Broderick-Westrope/anvil/pull/333) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
+- [Fix a double count in the step usage recorder&#39;s concurrent close test](https://github.com/Broderick-Westrope/anvil/pull/332) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
 - [Finish the GUI cleanup: overlays, sizes and the chief pane own their rules; shared quiet buttons and small cards](https://github.com/Broderick-Westrope/anvil/pull/331) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (today)
-- [Draw HTML lists inside GUI table cells as lines](https://github.com/Broderick-Westrope/anvil/pull/330) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
-- [Add yolo auto: rules deny without prompting and the agent hands the step over](https://github.com/Broderick-Westrope/anvil/pull/329) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
-- [Remind /today on Mondays to back up Horme&#39;s D1](https://github.com/Broderick-Westrope/dotagents/pull/29) on [Broderick-Westrope/dotagents](https://github.com/Broderick-Westrope/dotagents) (1 day ago)
-- [Add the GUI&#39;s lead page: header, timeline across runs, Touched and links (T90 slice 2)](https://github.com/Broderick-Westrope/anvil/pull/326) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (2 days ago)
 
 ## ⭐ Recent stars
 
