@@ -9,10 +9,10 @@ For an up-to-date list of my top skills, please see [my CV](./CV/cv.pdf). This i
 
 ## 🔭 I’m currently working on...
 
-- [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) - ⚒️ Opinionated agent harness TUI (today)
+- [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) - ⚒️ Opinionated agent harness TUI (1 day ago)
 - [Broderick-Westrope/revu](https://github.com/Broderick-Westrope/revu) - Use AI for code reviews in a way that keeps you in-the-know. (1 week ago)
 - [Broderick-Westrope/chimera](https://github.com/Broderick-Westrope/chimera) - A fast mutation tester for Go: every mutant compiled into one test binary, switched on at run time (1 week ago)
-- [Broderick-Westrope/dimwit](https://github.com/Broderick-Westrope/dimwit) - A tiny macOS menu bar app that dims every screen you aren&#39;t using. (4 weeks ago)
+- [Broderick-Westrope/dimwit](https://github.com/Broderick-Westrope/dimwit) - A tiny macOS menu bar app that dims every screen you aren&#39;t using. (1 month ago)
 - [Broderick-Westrope/prpost](https://github.com/Broderick-Westrope/prpost) - Post PRs to Slack from a TUI via a Zapier hook, and keep their state emoji current (1 month ago)
 
 ## 🌱 My latest projects
@@ -26,16 +26,16 @@ For an up-to-date list of my top skills, please see [my CV](./CV/cv.pdf). This i
 ## 🚀 Latest releases I've contributed to
 
 - [Broderick-Westrope/wtp](https://github.com/Broderick-Westrope/wtp) ([v3.5.0](https://github.com/Broderick-Westrope/wtp/releases/tag/v3.5.0), 1 month ago) - An opinionated fork of satococoa/wtp.
-- [Broderick-Westrope/muninn](https://github.com/Broderick-Westrope/muninn) ([v0.10.1](https://github.com/Broderick-Westrope/muninn/releases/tag/v0.10.1), 1 month ago) - Local code search across all your GitHub repos, for you and your agents.
+- [Broderick-Westrope/muninn](https://github.com/Broderick-Westrope/muninn) ([v0.10.1](https://github.com/Broderick-Westrope/muninn/releases/tag/v0.10.1), 2 months ago) - Local code search across all your GitHub repos, for you and your agents.
 - [Broderick-Westrope/tetrigo](https://github.com/Broderick-Westrope/tetrigo) ([v0.2.0](https://github.com/Broderick-Westrope/tetrigo/releases/tag/v0.2.0), 2 years ago) - Play Tetris in your terminal.
 
 ## 🔨 Latest Pull Requests I published
 
-- [Add the GUI&#39;s lead page: header, timeline across runs, Touched and links (T90 slice 2)](https://github.com/Broderick-Westrope/anvil/pull/326) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
-- [Describe the task tool&#39;s parameters to the model](https://github.com/Broderick-Westrope/anvil/pull/325) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
-- [Rebuild when any embedded file changes](https://github.com/Broderick-Westrope/anvil/pull/324) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
-- [Fix a race in the chief hour-cache summary test](https://github.com/Broderick-Westrope/anvil/pull/323) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
-- [Move the GUI&#39;s wall-clock times into one module, with midnight right on DST days](https://github.com/Broderick-Westrope/anvil/pull/322) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
+- [Draw HTML lists inside GUI table cells as lines](https://github.com/Broderick-Westrope/anvil/pull/330) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
+- [Add yolo auto: rules deny without prompting and the agent hands the step over](https://github.com/Broderick-Westrope/anvil/pull/329) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (1 day ago)
+- [Remind /today on Mondays to back up Horme&#39;s D1](https://github.com/Broderick-Westrope/dotagents/pull/29) on [Broderick-Westrope/dotagents](https://github.com/Broderick-Westrope/dotagents) (1 day ago)
+- [Add the GUI&#39;s lead page: header, timeline across runs, Touched and links (T90 slice 2)](https://github.com/Broderick-Westrope/anvil/pull/326) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (2 days ago)
+- [Describe the task tool&#39;s parameters to the model](https://github.com/Broderick-Westrope/anvil/pull/325) on [Broderick-Westrope/anvil](https://github.com/Broderick-Westrope/anvil) (2 days ago)
 
 ## ⭐ Recent stars
 
@@ -43,7 +43,7 @@ For an up-to-date list of my top skills, please see [my CV](./CV/cv.pdf). This i
 - [KEINOS/go-nn](https://github.com/KEINOS/go-nn) - Model-independent neural network primitives for Go, with scalar and tensor autograd, reusable layers, Adam optimization, and optional WGPU acceleration. (2 months ago)
 - [NotProtonNot/NotProton](https://github.com/NotProtonNot/NotProton) - Steam Play for macOS (2 months ago)
 - [achristmascarl/rainfrog](https://github.com/achristmascarl/rainfrog) - 🐸 a database tool for the terminal (2 months ago)
-- [wfzyx/von](https://github.com/wfzyx/von) - The open-source System One decision model. Sub-15ms, non-autoregressive, local drop-in alternative to TypeSafe Jev. (2 months ago)
+- [wfzyx/von](https://github.com/wfzyx/von) - The open-source System One decision model. Sub-15ms, non-autoregressive, local drop-in alternative to TypeSafe Jev. (3 months ago)
 
 ## 💬 Feedback
 
